@@ -1,0 +1,25 @@
+{
+  "name": "Caterine Mejía | Bienestar desde adentro",
+  "short_name": "Caterine Mejía",
+  "description": "Tarjeta digital de Caterine Mejía: bienestar, terapias y contacto.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B4540",
+  "lang": "es-CO",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
